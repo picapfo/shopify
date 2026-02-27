@@ -1,0 +1,247 @@
+/* Header */
+.header {
+    background: #fefbf1;
+    padding: 27px 585px 0 585px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+
+}
+
+.header__nav {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.header__link {
+    text-decoration: none;
+    color: #703412;
+    font-size: 14px;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.header__link:hover {
+    color: #703412;
+}
+
+/* Hero */
+.hero {
+    background: #fefbf1;
+    padding: 100px 20px 150px;
+    min-height: 600px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+.hero__content {
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 80px;
+    line-height: 110%;
+    color: #703412;
+    max-width: 700px;
+    text-align: left;
+    margin-left: 60px;
+}
+
+.hero__label {
+    font-weight: 400;
+    font-size: 11px;
+    line-height: 400%;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: #703412;
+    margin-bottom: 22px;
+    
+}
+
+.hero__title {
+    width: 848px;
+    height: 264px;
+    font-size: 80px;
+    font-weight: 400;
+    line-height: 110%;
+    color: #703412;
+    margin-bottom: 140px;
+    
+}
+
+.hero__desc {
+    font-size: 32px;
+    font-weight: 400;
+    line-height: 130%;
+    color: #703412;
+    margin-bottom: 194px;
+}
+.section {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 20px 80px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+    background: transparent;
+}
+
+
+body {
+    background: #fefbf1;
+}
+
+
+
+.card1:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(19,18,19,0.04);
+}
+
+.site-footer {
+    width: 2400px;
+    height: 644px;
+    background: #0d4b3f; 
+    color: rgba(255,255,255,0.95);
+    padding: 64px 20px 32px;
+}
+
+.site-footer__inner {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 220px 160px 260px;
+    gap: 24px;
+    align-items: start;
+}
+
+.footer__label {
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 150%;
+    letter-spacing: 0.13em;
+    text-transform: uppercase;
+    color: #fff;
+    gap: 120px 1059px 506px 72px;
+
+}
+
+.footer__cta {
+    width: 711px; 
+    height: 88px;
+    font-weight: 400;
+    font-size: 30px;
+    line-height: 128%;
+    color: #fff;
+}
+
+
+
+.footer__list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    color: rgba(255,255,255,0.85);
+    font-size: 13px;
+}
+
+.footer__contact  {
+    font-style: normal;
+    color: rgba(255,255,255,0.85);
+    font-size: 13px;
+}
+
+.footer__bar {
+    max-width: 1200px;
+    margin: 28px auto 0;
+    padding-top: 18px;
+    color: rgba(255,255,255,0.6);
+    border-top: 1px solid rgba(255,255,255,0.04);
+}
+
+
+.card1 {
+    display: flex;
+    flex-direction: column;
+    gap: 34px;
+    background: transparent;
+    transition: transform .25s ease, box-shadow .25s ease;
+}
+
+.card1__thumb {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    overflow: hidden;
+    border-radius: 12px;
+    box-shadow: 0 8px 24px rgba(19,18,19,0.06);
+    background: #f7f5f0;
+}
+
+.card1__thumb img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform .45s ease;
+}
+
+.card1:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 30px rgba(19,18,19,0.06); /* более мягкая тень, без резких рамок */
+}
+
+.card1:hover .card1__thumb img {
+    transform: scale(1.03);
+}
+
+.card1__title {
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 120%;
+    color: #703412;
+    margin-top: -34px;
+    padding-left: 30px;
+}
+.card44 {
+    width: 312px;
+    height: 310px;
+
+}
+.card1__desc{
+    font-weight: 400;
+    font-size: 11px;
+    line-height: 150%;
+    letter-spacing: 0.13em;
+    text-transform: uppercase;
+    color: rgba(112, 52, 18, 0.72);
+    margin-top: 8px;
+    padding-left: 30px;
+    
+}
+
+
+.card1--cover .card1__thumb {
+    aspect-ratio: 1 / 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #dfe9ec;
+}
+
+.card1--cover .cover-inner {
+    width: 100%;
+    height: 100%;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #703412;
+    font-weight: 500;
+}
+
+
+
+
